@@ -68,7 +68,7 @@ Specially Appointed Assistant Professor (Postdoctoral Researcher) in [Prof. Kaor
 
 ## Selected publications
 
-1. **Marcus WH**, Nomoto M, Inokuchi K. A novel head-fixed olfactory paradigm for transitive inference in mice. *Molecular Brain*, submitted 2026. [Code and materials](https://github.com/wagih97/Marcus_Microreport_Olfactory_TI)
+1. **Marcus WH**, Nomoto M, Inokuchi K. A novel head-fixed olfactory paradigm for transitive inference in mice. *Molecular Brain*, accepted 2026. [Code and materials](https://github.com/wagih97/Marcus_Microreport_Olfactory_TI)
 2. Rabie MA\*, **Marcus WH**\*, Sadek MA\*, et al. Repositioning of a nutraceutical, scoparone, in the management of MK-801-induced schizophrenia-like behavior in mice: an insight into SIRT1/PGC-1α/TFAM pathway. *European Journal of Pharmacology* 2025;1004:177981. [doi:10.1016/j.ejphar.2025.177981](https://doi.org/10.1016/j.ejphar.2025.177981)
 3. **Marcus WH**, Ruby HA, Mousa MO, et al. Assessing cognitive, depression-, and anxiety-related effects of umbelliferone in mice. *Acta Poloniae Pharmaceutica – Drug Research* 2025;82(6):983–995. [doi:10.32383/appdr/219160](https://doi.org/10.32383/appdr/219160)
 4. **Marcus WH**, Ruby HA, Awwad AE, et al. Modulatory effects of bioactive natural compounds on pruritic pathways: mechanistic basis and therapeutic prospects. *Inflammopharmacology* 2025;33:7079–7106. [doi:10.1007/s10787-025-01999-1](https://doi.org/10.1007/s10787-025-01999-1)
